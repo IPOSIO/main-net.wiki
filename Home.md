@@ -1,6 +1,6 @@
 安装 ipos 第一阶段 主网
 
-#1.安装go语言开发环境
+# 1.安装go语言开发环境
 
 https://dl.google.com/go/go1.12.linux-amd64.tar.gz
 
@@ -18,33 +18,35 @@ source /etc/profile
 
 go version
 
-#2.下载 代码。
+# 2.下载 代码。
 
 git clone https://github.com/IPOSIO/main-net.git 
 
 
-#3.编译
+# 3.编译
 
 进入到代码目录。cd main-net/
 
 make all
 
-#4.准备运行
+# 4.准备运行
 
-4.1新建工作目录，如 ~/ipos-net
+## 4.1新建工作目录，
+
+如 ~/ipos-net
 
 进入目录 
 
-4.2 生成节点key
+## 4.2 生成节点key
 
 /root/main-net/build/bin/bootnode --genkey=boot.key
 
-4.3 启动
+## 4.3 启动
 
 /root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key   console
 
 
-5. 挖矿
+# 5. 挖矿
 
 设置挖矿账号
 
