@@ -64,3 +64,9 @@ web3.fromWei(web3.eth.getBalance("0x0d3658f046233013C69F28889f778a03990c4309"),"
 停止挖矿
 
 miner.stop()
+
+## 5.1 直接启用挖矿
+
+```
+/root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key  --etherbase 0x0d3658f046233013C69F28889f778a03990c4309 --mine --minerthreads 4
+```
