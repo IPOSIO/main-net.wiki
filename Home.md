@@ -43,7 +43,7 @@ make all
 
 ## 4.3 启动
 
-/root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key   console
+/root/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node0 --port 30303  --nodekey=boot.key   console
 
 
 # 5. 挖矿
@@ -68,7 +68,7 @@ miner.stop()
 ## 5.1 直接启用挖矿
 
 ```
-/root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
+/root/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node0 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
 ```
 
 
