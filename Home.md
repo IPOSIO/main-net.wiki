@@ -50,7 +50,7 @@ make all
 
 设置挖矿账号
 
-miner.setEtherbase("0x0d3658f046233013C69F28889f778a03990c4309")
+miner.setEtherbase("0x123456793663953103cf70235fe37b9893a4db6f")
 
 开启一个线程挖矿
 
@@ -59,7 +59,7 @@ miner.start(1)
 
 查看余额
 
-web3.fromWei(web3.eth.getBalance("0x0d3658f046233013C69F28889f778a03990c4309"),"ether")
+web3.fromWei(web3.eth.getBalance("0x123456793663953103cf70235fe37b9893a4db6f"),"ether")
 
 停止挖矿
 
@@ -68,5 +68,8 @@ miner.stop()
 ## 5.1 直接启用挖矿
 
 ```
-/root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key  --etherbase 0x0d3658f046233013C69F28889f778a03990c4309 --mine --minerthreads 4
+/root/data/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "db,eth,net,personal,web3" --datadir node1 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
 ```
+
+
+0x123456793663953103cf70235fe37b9893a4db6f 一定要换成自己的地址。
