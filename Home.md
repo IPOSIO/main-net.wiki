@@ -1,6 +1,7 @@
 安装 ipos 第一阶段 主网
 
 #1.安装go语言开发环境
+
 https://dl.google.com/go/go1.12.linux-amd64.tar.gz
 
 sudo tar -zxvf ~/go1.12.linux-amd64.tar.gz -C /usr/local/
@@ -8,7 +9,9 @@ sudo tar -zxvf ~/go1.12.linux-amd64.tar.gz -C /usr/local/
 vim /etc/profile
 
 export GOROOT=/usr/local/go
+
 export PATH=$PATH:$GOROOT/bin
+
 export GOPATH=$HOME/gopath
 
 source /etc/profile
