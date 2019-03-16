@@ -73,3 +73,41 @@ miner.stop()
 
 
 0x123456793663953103cf70235fe37b9893a4db6f 一定要换成自己的地址。
+
+
+### 其他常用命令 
+管理
+查看节点信息
+
+admin.nodeInfo.enode
+
+添加节点
+
+admin.addPeer("enode://68e0521d09978e51d47b05d7b0c6cf2227b6c821866d5df995deb08a4569d062e13045e9482f4e94fa13895df65a1b1a2d85f2a664d933c02f565998daf64584@192.168.10.41:30303?discport=0")
+
+
+admin.nodeInfo
+
+创建地址
+
+personal.newAccount()
+
+
+查看块高
+
+eth.blockNumber
+
+
+查看挖矿收益地址
+
+eth.coinbase
+
+
+查看交易池子
+txpool.content
+
+查看本节点信息
+admin.peers
+
+查看节点连接数
+net.peerCount
