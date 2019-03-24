@@ -74,6 +74,16 @@ miner.stop()
 
 0x123456793663953103cf70235fe37b9893a4db6f 一定要换成自己的地址。
 
+## 5.2 使用gpu挖矿
+
+下载 程序 https://github.com/ethereum-mining/ethminer/releases
+
+解压后 用命令执行
+```
+ethminer -G -P http://127.0.0.1:8545
+```
+
+http://127.0.0.1:8545 是geth 的rpc端口。
 
 # 注意事项
 
