@@ -85,6 +85,16 @@ ethminer -G -P http://127.0.0.1:8545
 
 http://127.0.0.1:8545 是geth 的rpc端口。
 
+--rpcapi "eth,miner,web3"  geth启动 要 miner 并且开启挖矿任务。
+
+可以用http请求开启和关闭
+
+curl -H "Content-Type: application/json" -X POST --data '{"jsonrpc":"2.0","method":"miner_start","params":[],"id":74}' http://127.0.0.1:8545
+
+curl -H "Content-Type: application/json" -X POST --data '{"jsonrpc":"2.0","method":"miner_stop","params":[],"id":74}' http://127.0.0.1:8545
+
+
+
 # 注意事项
 
 防火墙  要打开30303 端口。 如果你是公网ip。
