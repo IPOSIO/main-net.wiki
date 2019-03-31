@@ -62,12 +62,19 @@ GET /addr
 ```
 
 data[0].[0] : TxHash
+
 data[0].[1] : block
+
 data[0].[2] : from
+
 data[0].[3] : to
+
 data[0].[4] : 数量
+
 data[0].[5] : Gas Limit
+
 data[0].[6] : 时间戳
+
 data[0].[7] : null
 ---
 
