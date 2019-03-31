@@ -15,7 +15,7 @@
 ### HTTP 请求
 
 ```
-GET /addr
+POST /addr
 ```
 
 ### URL 参数
@@ -33,6 +33,25 @@ GET /addr
 "order":[{"column":6,"dir":"desc"}],"start":0,"length":20,"search":{"value":"","regex":false},"addr":"0x123456793663953103cf70235fe37b9893a4db6f","count":6}
 ```
 
+
+说明
+
+说明
+
+addr为地址
+
+start 是起始位置。
+length为长度。
+
+翻页时，需自己计算 起始位置。
+
+第一页 start为0，length为 20.
+
+第二页 start为20 ，length为20；
+
+第n页  start为20n，length为 20；
+
+排序按第六列排序。即时间 desc排序
 
 ### 响应体
 
@@ -76,6 +95,15 @@ data[0].[5] : Gas Limit
 data[0].[6] : 时间戳
 
 data[0].[7] : null
+
+
+示例
+
+```
+curl 'http://explorer.iposlab.com/addr' -H 'Content-Type: application/json;charset=UTF-8' -H 'Accept: application/json, text/plain, */*'  --data-binary '{"draw":1,"columns":[{"data":0,"name":"","searchable":true,"orderable":false,"search":{"value":"","regex":false}},{"data":1,"name":"","searchable":true,"orderable":true,"search":{"value":"","regex":false}},{"data":2,"name":"","searchable":true,"orderable":false,"search":{"value":"","regex":false}},{"data":3,"name":"","searchable":true,"orderable":false,"search":{"value":"","regex":false}},{"data":4,"name":"","searchable":true,"orderable":false,"search":{"value":"","regex":false}},{"data":5,"name":"","searchable":false,"orderable":true,"search":{"value":"","regex":false}},{"data":6,"name":"","searchable":true,"orderable":true,"search":{"value":"","regex":false}}],"order":[{"column":6,"dir":"desc"}],"start":0,"length":20,"search":{"value":"","regex":false},"addr":"0xe686ab5d1ff7682aeb88d30bec92b8d92374016b","count":8}' --compressed
+```
+
+
 
 ---
 
@@ -128,6 +156,12 @@ GET /web3relay
 	"gasPriceEther": "0.000000018",
 	"txFee": 0.00037799999999999997
 }
+```
+
+
+示例
+```
+curl 'http://explorer.iposlab.com/web3relay' -H 'Content-Type: application/json;charset=UTF-8' -H 'Accept: application/json, text/plain, */*' --data-binary '{"tx":"0x609ce1df983e316e3483b3e3bdb697d832a975d7d8812af00002910df006490b"}' --compressed
 ```
 http://explorer.iposlab.com/tx/0x609ce1df983e316e3483b3e3bdb697d832a975d7d8812af00002910df006490b
 ---
