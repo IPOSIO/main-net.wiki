@@ -113,7 +113,7 @@ curl 'http://explorer.iposlab.com/addr' -H 'Content-Type: application/json;chars
 ### HTTP 请求
 
 ```
-GET /web3relay
+POST /web3relay
 ```
 
 ### URL 参数
