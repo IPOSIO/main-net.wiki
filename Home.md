@@ -43,7 +43,7 @@ make all
 
 ## 4.3 启动
 
-/root/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key   console
+/root/main-net/build/bin/ipos --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key   console
 
 
 # 5. 挖矿
@@ -68,7 +68,7 @@ miner.stop()
 ## 5.1 直接启用挖矿
 
 ```
-/root/main-net/build/bin/geth --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
+/root/main-net/build/bin/ipos --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
 ```
 
 
@@ -83,7 +83,7 @@ miner.stop()
 ethminer -G -P http://127.0.0.1:8545
 ```
 
-http://127.0.0.1:8545 是geth 的rpc端口。
+http://127.0.0.1:8545 是ipos 的rpc端口。
 
 --rpcapi "eth,miner,web3"  geth启动 要 miner 并且开启挖矿任务。
 
