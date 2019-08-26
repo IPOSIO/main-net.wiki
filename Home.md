@@ -68,9 +68,13 @@ miner.stop()
 ## 5.1 直接启用挖矿
 
 ```
-/root/main-net/build/bin/ipos --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4
+/root/main-net/build/bin/ipos --rpc --rpccorsdomain "*" --rpcaddr 127.0.0.1    --rpcapi "eth,web3" --datadir node0 --port 30303  --nodekey=boot.key  --etherbase 0x123456793663953103cf70235fe37b9893a4db6f --mine --minerthreads 4 -targetgaslimit 80000000
 ```
 
+
+```
+矿工请设置 -targetgaslimit 80000000 ，增大块的计算能力。
+```
 
 0x123456793663953103cf70235fe37b9893a4db6f 一定要换成自己的地址。
 
